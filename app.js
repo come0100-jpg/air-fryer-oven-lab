@@ -608,11 +608,13 @@
     return d;
   }
   function readAf() {
+    var tm = num('af-time');
     return {
       dir: radioVal('af-dir', 'oven2af'),
       unit: radioVal('af-unit', state.unit),
       temp: num('af-temp'),
-      time: num('af-time'),
+      time: tm,
+      timeMin: tm,
       food: ($('af-food') || {}).value || 'meat',
       basket: ($('af-basket') || {}).value || 'single'
     };
