@@ -155,6 +155,7 @@
     afTimeLabel: ['Recipe time', '레시피 시간'],
     afMinUnit: ['minutes', '분'],
     afMinWord: ['min', '분'],
+    afMinSuffix: [' min', '분'],
     afFoodLabel: ['Food type adjustment', '재료 유형 보정'],
     afFoodMeat: ['Meat & poultry (no change)', '육류·가금류 (변화 없음)'],
     afFoodFrozen: ['Frozen convenience food (+10% time)', '냉동 간편식 (시간 +10%)'],
@@ -295,6 +296,10 @@
     tmSecLabel: ['Seconds', '초'],
     tmShakeLabel: ['Remind me halfway to shake / flip', '절반 시점에 흔들기·뒤집기 알림'],
     tmAddBtn: ['Add timer', '타이머 추가'],
+    tmQuick5: ['5 min', '5분'],
+    tmQuick10: ['10 min', '10분'],
+    tmQuick15: ['15 min', '15분'],
+    tmQuick20: ['20 min', '20분'],
     tmNote: ['Timers run in this browser tab only — keep the tab open (the tab title shows the countdown). Beeps use the Web Audio API and need the phone/computer volume on; the on-screen banner shows even when muted.', '타이머는 이 브라우저 탭이 열려 있는 동안만 작동합니다(탭 제목에 남은 시간이 표시됩니다). 비프음은 Web Audio API로 울리므로 기기 볼륨이 켜져 있어야 하고, 무음이어도 화면 배너는 표시됩니다.'],
     tmEmpty: ['No timers yet. Add one on the left, or tap “Send to Timer” on the oven ↔ air fryer converter or the cheat sheet.', '아직 타이머가 없습니다. 왼쪽에서 추가하거나, 오븐 ↔ 에어프라이어 변환기·치트시트의 “타이머로 보내기”를 눌러 보세요.'],
     tmStatusReady: ['Ready', '준비됨'],
@@ -716,7 +721,7 @@
     setText('af-out-shake', fmtClock(r.shakeSec));
 
     /* breakdown */
-    setText('af-bd-source', tpl('afSourceTpl', { app: srcApp, temp: fmtNum(r.srcTemp, r.srcTemp % 1 ? 1 : 0), unit: '°' + u, time: fmtNum(r.srcTimeMin, r.srcTimeMin % 1 ? 1 : 0), min: ' ' + t('afMinWord') }));
+    setText('af-bd-source', tpl('afSourceTpl', { app: srcApp, temp: fmtNum(r.srcTemp, r.srcTemp % 1 ? 1 : 0), unit: '°' + u, time: fmtNum(r.srcTimeMin, r.srcTimeMin % 1 ? 1 : 0), min: t('afMinSuffix') }));
     if (u === 'F') {
       var dF = r.tempDelta * 9 / 5;
       var loF = Math.min(r.tempLo, r.tempHi) * 9 / 5;
@@ -753,7 +758,7 @@
     var lines = [];
     lines.push(t('afCopyHeader'));
     lines.push(apps[0] + ' → ' + apps[1]);
-    lines.push(tpl('afSourceTpl', { app: apps[0], temp: fmtNum(r.srcTemp, r.srcTemp % 1 ? 1 : 0), unit: '°' + r.unit, time: fmtNum(r.srcTimeMin, r.srcTimeMin % 1 ? 1 : 0), min: ' ' + t('afMinWord') }));
+    lines.push(tpl('afSourceTpl', { app: apps[0], temp: fmtNum(r.srcTemp, r.srcTemp % 1 ? 1 : 0), unit: '°' + r.unit, time: fmtNum(r.srcTimeMin, r.srcTimeMin % 1 ? 1 : 0), min: t('afMinSuffix') }));
     lines.push(tpl('afFinalTpl', { app: apps[1], c: r.tempC, f: r.tempF, time: fmtClock(r.totalSec) }));
     lines.push(tpl('afTempRangeTpl', { cLo: r.rangeC[0], cHi: r.rangeC[1], fLo: r.rangeF[0], fHi: r.rangeF[1] }));
     lines.push(t('afOutTimeRangeLabel') + ': ' + fmtClock(r.secLo) + '–' + fmtClock(r.secHi));
@@ -873,7 +878,7 @@
     }
     setText('mw-out-check', fmtClock(r.checkSec));
     setText('mw-out-stir', fmtClock(r.stirSec));
-    setText('mw-out-energy', fmtNum(r.energy));
+    setText('mw-out-energy', fmtNum(r.energy) + ' J');
     setText('mw-out-energy-sub', tpl('mwEnergySubTpl', { w: r.w1, t: r.t1 }));
     setText('mw-out-ratio', fmt2(r.ratio) + '×');
     setText('mw-out-ratio-sub', tpl('mwRatioSubTpl', { w2: r.w2, w1: r.w1 }));
@@ -922,12 +927,12 @@
     var catKey = { frozen: 'gdCatFrozen', meat: 'gdCatMeat', veg: 'gdCatVeg', easy: 'gdCatEasy' }[g.cat];
     var afDd, ovDd, mwDd, safeDd;
     if (g.afC !== null && g.afC !== undefined) {
-      afDd = '<dd><span class="gd-temp">' + tempLine(g.afC) + '</span><span class="gd-time">' + g.afMin[0] + '–' + g.afMin[1] + ' ' + esc(t('afMinWord')) + '</span></dd>';
+      afDd = '<dd><span class="gd-temp">' + tempLine(g.afC) + '</span><span class="gd-time">' + g.afMin[0] + '–' + g.afMin[1] + esc(t('afMinSuffix')) + '</span></dd>';
     } else {
       afDd = '<dd class="is-none">—</dd>';
     }
     if (g.ovenC !== null && g.ovenC !== undefined) {
-      ovDd = '<dd><span class="gd-temp">' + tempLine(g.ovenC) + '</span><span class="gd-time">' + g.ovenMin[0] + '–' + g.ovenMin[1] + ' ' + esc(t('afMinWord')) + '</span></dd>';
+      ovDd = '<dd><span class="gd-temp">' + tempLine(g.ovenC) + '</span><span class="gd-time">' + g.ovenMin[0] + '–' + g.ovenMin[1] + esc(t('afMinSuffix')) + '</span></dd>';
     } else {
       ovDd = '<dd class="is-none">—</dd>';
     }
