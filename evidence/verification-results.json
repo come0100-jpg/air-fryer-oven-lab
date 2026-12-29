@@ -1,0 +1,1796 @@
+{
+  "summary": {
+    "passed": 197,
+    "total": 197,
+    "failed": 0,
+    "failures": []
+  },
+  "cases": {
+    "af_default": {
+      "valid": true,
+      "dir": "oven2af",
+      "unit": "C",
+      "toAF": true,
+      "srcTemp": 200.0,
+      "srcC": 200.0,
+      "srcTimeMin": 25.0,
+      "srcTimeSec": 1500,
+      "tempC": 185,
+      "tempF": 365,
+      "rangeC": [
+        180,
+        185
+      ],
+      "rangeF": [
+        355,
+        365
+      ],
+      "totalSec": 1200,
+      "secLo": 1125,
+      "secHi": 1275,
+      "savedSec": 300,
+      "savedPct": 20.0,
+      "halfFrac": 0.5,
+      "shakeSec": 600,
+      "tempDelta": -15,
+      "tempLo": -20,
+      "tempHi": -15,
+      "timeFactor": 0.8,
+      "timeLo": 0.75,
+      "timeHi": 0.85,
+      "foodKey": "meat",
+      "foodTime": 1.0,
+      "foodTemp": 0,
+      "basketKey": "single",
+      "basketFactor": 1.0
+    },
+    "af_frozen": {
+      "valid": true,
+      "dir": "oven2af",
+      "unit": "C",
+      "toAF": true,
+      "srcTemp": 200.0,
+      "srcC": 200.0,
+      "srcTimeMin": 25.0,
+      "srcTimeSec": 1500,
+      "tempC": 185,
+      "tempF": 365,
+      "rangeC": [
+        180,
+        185
+      ],
+      "rangeF": [
+        355,
+        365
+      ],
+      "totalSec": 1320,
+      "secLo": 1238,
+      "secHi": 1403,
+      "savedSec": 180,
+      "savedPct": 12.0,
+      "halfFrac": 0.5,
+      "shakeSec": 660,
+      "tempDelta": -15,
+      "tempLo": -20,
+      "tempHi": -15,
+      "timeFactor": 0.8,
+      "timeLo": 0.75,
+      "timeHi": 0.85,
+      "foodKey": "frozen",
+      "foodTime": 1.1,
+      "foodTemp": 0,
+      "basketKey": "single",
+      "basketFactor": 1.0
+    },
+    "af_veg": {
+      "valid": true,
+      "dir": "oven2af",
+      "unit": "C",
+      "toAF": true,
+      "srcTemp": 200.0,
+      "srcC": 200.0,
+      "srcTimeMin": 25.0,
+      "srcTimeSec": 1500,
+      "tempC": 185,
+      "tempF": 365,
+      "rangeC": [
+        180,
+        185
+      ],
+      "rangeF": [
+        355,
+        365
+      ],
+      "totalSec": 1080,
+      "secLo": 1013,
+      "secHi": 1148,
+      "savedSec": 420,
+      "savedPct": 28.000000000000004,
+      "halfFrac": 0.5,
+      "shakeSec": 540,
+      "tempDelta": -15,
+      "tempLo": -20,
+      "tempHi": -15,
+      "timeFactor": 0.8,
+      "timeLo": 0.75,
+      "timeHi": 0.85,
+      "foodKey": "veg",
+      "foodTime": 0.9,
+      "foodTemp": 0,
+      "basketKey": "single",
+      "basketFactor": 1.0
+    },
+    "af_baking": {
+      "valid": true,
+      "dir": "oven2af",
+      "unit": "C",
+      "toAF": true,
+      "srcTemp": 180.0,
+      "srcC": 180.0,
+      "srcTimeMin": 30.0,
+      "srcTimeSec": 1800,
+      "tempC": 155,
+      "tempF": 310,
+      "rangeC": [
+        150,
+        155
+      ],
+      "rangeF": [
+        300,
+        310
+      ],
+      "totalSec": 1584,
+      "secLo": 1485,
+      "secHi": 1683,
+      "savedSec": 216,
+      "savedPct": 12.0,
+      "halfFrac": 0.6666666666666666,
+      "shakeSec": 1056,
+      "tempDelta": -15,
+      "tempLo": -20,
+      "tempHi": -15,
+      "timeFactor": 0.8,
+      "timeLo": 0.75,
+      "timeHi": 0.85,
+      "foodKey": "baking",
+      "foodTime": 1.1,
+      "foodTemp": -10,
+      "basketKey": "single",
+      "basketFactor": 1.0
+    },
+    "af_conv2af": {
+      "valid": true,
+      "dir": "conv2af",
+      "unit": "C",
+      "toAF": true,
+      "srcTemp": 200.0,
+      "srcC": 200.0,
+      "srcTimeMin": 25.0,
+      "srcTimeSec": 1500,
+      "tempC": 190,
+      "tempF": 375,
+      "rangeC": [
+        185,
+        190
+      ],
+      "rangeF": [
+        365,
+        375
+      ],
+      "totalSec": 1275,
+      "secLo": 1200,
+      "secHi": 1350,
+      "savedSec": 225,
+      "savedPct": 15.0,
+      "halfFrac": 0.5,
+      "shakeSec": 638,
+      "tempDelta": -10,
+      "tempLo": -15,
+      "tempHi": -10,
+      "timeFactor": 0.85,
+      "timeLo": 0.8,
+      "timeHi": 0.9,
+      "foodKey": "meat",
+      "foodTime": 1.0,
+      "foodTemp": 0,
+      "basketKey": "single",
+      "basketFactor": 1.0
+    },
+    "af_af2oven": {
+      "valid": true,
+      "dir": "af2oven",
+      "unit": "C",
+      "toAF": false,
+      "srcTemp": 185.0,
+      "srcC": 185.0,
+      "srcTimeMin": 20.0,
+      "srcTimeSec": 1200,
+      "tempC": 200,
+      "tempF": 390,
+      "rangeC": [
+        200,
+        205
+      ],
+      "rangeF": [
+        390,
+        400
+      ],
+      "totalSec": 1500,
+      "secLo": 1412,
+      "secHi": 1600,
+      "savedSec": -300,
+      "savedPct": -25.0,
+      "halfFrac": 0.5,
+      "shakeSec": 750,
+      "tempDelta": 15,
+      "tempLo": 15,
+      "tempHi": 20,
+      "timeFactor": 1.25,
+      "timeLo": 1.1764705882352942,
+      "timeHi": 1.3333333333333333,
+      "foodKey": null,
+      "foodTime": 1.0,
+      "foodTemp": 0,
+      "basketKey": "single",
+      "basketFactor": 1.0
+    },
+    "af_af2conv": {
+      "valid": true,
+      "dir": "af2conv",
+      "unit": "C",
+      "toAF": false,
+      "srcTemp": 190.0,
+      "srcC": 190.0,
+      "srcTimeMin": 21.25,
+      "srcTimeSec": 1275,
+      "tempC": 200,
+      "tempF": 390,
+      "rangeC": [
+        200,
+        205
+      ],
+      "rangeF": [
+        390,
+        400
+      ],
+      "totalSec": 1500,
+      "secLo": 1417,
+      "secHi": 1594,
+      "savedSec": -225,
+      "savedPct": -17.647058823529413,
+      "halfFrac": 0.5,
+      "shakeSec": 750,
+      "tempDelta": 10,
+      "tempLo": 10,
+      "tempHi": 15,
+      "timeFactor": 1.1764705882352942,
+      "timeLo": 1.1111111111111112,
+      "timeHi": 1.25,
+      "foodKey": null,
+      "foodTime": 1.0,
+      "foodTemp": 0,
+      "basketKey": "single",
+      "basketFactor": 1.0
+    },
+    "af_f_input": {
+      "valid": true,
+      "dir": "oven2af",
+      "unit": "F",
+      "toAF": true,
+      "srcTemp": 400.0,
+      "srcC": 204.44444444444446,
+      "srcTimeMin": 30.0,
+      "srcTimeSec": 1800,
+      "tempC": 190,
+      "tempF": 375,
+      "rangeC": [
+        185,
+        190
+      ],
+      "rangeF": [
+        365,
+        375
+      ],
+      "totalSec": 1440,
+      "secLo": 1350,
+      "secHi": 1530,
+      "savedSec": 360,
+      "savedPct": 20.0,
+      "halfFrac": 0.5,
+      "shakeSec": 720,
+      "tempDelta": -15,
+      "tempLo": -20,
+      "tempHi": -15,
+      "timeFactor": 0.8,
+      "timeLo": 0.75,
+      "timeHi": 0.85,
+      "foodKey": "meat",
+      "foodTime": 1.0,
+      "foodTemp": 0,
+      "basketKey": "single",
+      "basketFactor": 1.0
+    },
+    "af_f_baking": {
+      "valid": true,
+      "dir": "oven2af",
+      "unit": "F",
+      "toAF": true,
+      "srcTemp": 350.0,
+      "srcC": 176.66666666666666,
+      "srcTimeMin": 30.0,
+      "srcTimeSec": 1800,
+      "tempC": 150,
+      "tempF": 305,
+      "rangeC": [
+        145,
+        150
+      ],
+      "rangeF": [
+        295,
+        305
+      ],
+      "totalSec": 1584,
+      "secLo": 1485,
+      "secHi": 1683,
+      "savedSec": 216,
+      "savedPct": 12.0,
+      "halfFrac": 0.6666666666666666,
+      "shakeSec": 1056,
+      "tempDelta": -15,
+      "tempLo": -20,
+      "tempHi": -15,
+      "timeFactor": 0.8,
+      "timeLo": 0.75,
+      "timeHi": 0.85,
+      "foodKey": "baking",
+      "foodTime": 1.1,
+      "foodTemp": -10,
+      "basketKey": "single",
+      "basketFactor": 1.0
+    },
+    "af_full_frozen": {
+      "valid": true,
+      "dir": "oven2af",
+      "unit": "C",
+      "toAF": true,
+      "srcTemp": 200.0,
+      "srcC": 200.0,
+      "srcTimeMin": 25.0,
+      "srcTimeSec": 1500,
+      "tempC": 185,
+      "tempF": 365,
+      "rangeC": [
+        180,
+        185
+      ],
+      "rangeF": [
+        355,
+        365
+      ],
+      "totalSec": 1650,
+      "secLo": 1547,
+      "secHi": 1753,
+      "savedSec": -150,
+      "savedPct": -10.0,
+      "halfFrac": 0.5,
+      "shakeSec": 825,
+      "tempDelta": -15,
+      "tempLo": -20,
+      "tempHi": -15,
+      "timeFactor": 0.8,
+      "timeLo": 0.75,
+      "timeHi": 0.85,
+      "foodKey": "frozen",
+      "foodTime": 1.1,
+      "foodTemp": 0,
+      "basketKey": "full",
+      "basketFactor": 1.25
+    },
+    "af_half_basket": {
+      "valid": true,
+      "dir": "oven2af",
+      "unit": "C",
+      "toAF": true,
+      "srcTemp": 200.0,
+      "srcC": 200.0,
+      "srcTimeMin": 25.0,
+      "srcTimeSec": 1500,
+      "tempC": 185,
+      "tempF": 365,
+      "rangeC": [
+        180,
+        185
+      ],
+      "rangeF": [
+        355,
+        365
+      ],
+      "totalSec": 1320,
+      "secLo": 1238,
+      "secHi": 1403,
+      "savedSec": 180,
+      "savedPct": 12.0,
+      "halfFrac": 0.5,
+      "shakeSec": 660,
+      "tempDelta": -15,
+      "tempLo": -20,
+      "tempHi": -15,
+      "timeFactor": 0.8,
+      "timeLo": 0.75,
+      "timeHi": 0.85,
+      "foodKey": "meat",
+      "foodTime": 1.0,
+      "foodTemp": 0,
+      "basketKey": "half",
+      "basketFactor": 1.1
+    },
+    "af_boundary": {
+      "valid": true,
+      "dir": "oven2af",
+      "unit": "C",
+      "toAF": true,
+      "srcTemp": 190.0,
+      "srcC": 190.0,
+      "srcTimeMin": 10.0,
+      "srcTimeSec": 600,
+      "tempC": 175,
+      "tempF": 345,
+      "rangeC": [
+        170,
+        175
+      ],
+      "rangeF": [
+        340,
+        345
+      ],
+      "totalSec": 480,
+      "secLo": 450,
+      "secHi": 510,
+      "savedSec": 120,
+      "savedPct": 20.0,
+      "halfFrac": 0.5,
+      "shakeSec": 240,
+      "tempDelta": -15,
+      "tempLo": -20,
+      "tempHi": -15,
+      "timeFactor": 0.8,
+      "timeLo": 0.75,
+      "timeHi": 0.85,
+      "foodKey": "meat",
+      "foodTime": 1.0,
+      "foodTemp": 0,
+      "basketKey": "single",
+      "basketFactor": 1.0
+    },
+    "af_conv_f": {
+      "valid": true,
+      "dir": "conv2af",
+      "unit": "F",
+      "toAF": true,
+      "srcTemp": 375.0,
+      "srcC": 190.55555555555554,
+      "srcTimeMin": 20.0,
+      "srcTimeSec": 1200,
+      "tempC": 180,
+      "tempF": 355,
+      "rangeC": [
+        175,
+        180
+      ],
+      "rangeF": [
+        350,
+        355
+      ],
+      "totalSec": 1020,
+      "secLo": 960,
+      "secHi": 1080,
+      "savedSec": 180,
+      "savedPct": 15.0,
+      "halfFrac": 0.5,
+      "shakeSec": 510,
+      "tempDelta": -10,
+      "tempLo": -15,
+      "tempHi": -10,
+      "timeFactor": 0.85,
+      "timeLo": 0.8,
+      "timeHi": 0.9,
+      "foodKey": "meat",
+      "foodTime": 1.0,
+      "foodTemp": 0,
+      "basketKey": "single",
+      "basketFactor": 1.0
+    },
+    "af_af2oven_f": {
+      "valid": true,
+      "dir": "af2oven",
+      "unit": "F",
+      "toAF": false,
+      "srcTemp": 400.0,
+      "srcC": 204.44444444444446,
+      "srcTimeMin": 20.0,
+      "srcTimeSec": 1200,
+      "tempC": 220,
+      "tempF": 425,
+      "rangeC": [
+        220,
+        225
+      ],
+      "rangeF": [
+        425,
+        435
+      ],
+      "totalSec": 1500,
+      "secLo": 1412,
+      "secHi": 1600,
+      "savedSec": -300,
+      "savedPct": -25.0,
+      "halfFrac": 0.5,
+      "shakeSec": 750,
+      "tempDelta": 15,
+      "tempLo": 15,
+      "tempHi": 20,
+      "timeFactor": 1.25,
+      "timeLo": 1.1764705882352942,
+      "timeHi": 1.3333333333333333,
+      "foodKey": null,
+      "foodTime": 1.0,
+      "foodTemp": 0,
+      "basketKey": "single",
+      "basketFactor": 1.0
+    },
+    "af_roundtrip": {
+      "valid": true,
+      "dir": "af2oven",
+      "unit": "C",
+      "toAF": false,
+      "srcTemp": 185.0,
+      "srcC": 185.0,
+      "srcTimeMin": 20.0,
+      "srcTimeSec": 1200,
+      "tempC": 200,
+      "tempF": 390,
+      "rangeC": [
+        200,
+        205
+      ],
+      "rangeF": [
+        390,
+        400
+      ],
+      "totalSec": 1500,
+      "secLo": 1412,
+      "secHi": 1600,
+      "savedSec": -300,
+      "savedPct": -25.0,
+      "halfFrac": 0.5,
+      "shakeSec": 750,
+      "tempDelta": 15,
+      "tempLo": 15,
+      "tempHi": 20,
+      "timeFactor": 1.25,
+      "timeLo": 1.1764705882352942,
+      "timeHi": 1.3333333333333333,
+      "foodKey": null,
+      "foodTime": 1.0,
+      "foodTemp": 0,
+      "basketKey": "single",
+      "basketFactor": 1.0
+    },
+    "af_roundtrip_conv": {
+      "valid": true,
+      "dir": "af2conv",
+      "unit": "C",
+      "toAF": false,
+      "srcTemp": 190.0,
+      "srcC": 190.0,
+      "srcTimeMin": 21.25,
+      "srcTimeSec": 1275,
+      "tempC": 200,
+      "tempF": 390,
+      "rangeC": [
+        200,
+        205
+      ],
+      "rangeF": [
+        390,
+        400
+      ],
+      "totalSec": 1500,
+      "secLo": 1417,
+      "secHi": 1594,
+      "savedSec": -225,
+      "savedPct": -17.647058823529413,
+      "halfFrac": 0.5,
+      "shakeSec": 750,
+      "tempDelta": 10,
+      "tempLo": 10,
+      "tempHi": 15,
+      "timeFactor": 1.1764705882352942,
+      "timeLo": 1.1111111111111112,
+      "timeHi": 1.25,
+      "foodKey": null,
+      "foodTime": 1.0,
+      "foodTemp": 0,
+      "basketKey": "single",
+      "basketFactor": 1.0
+    },
+    "af_fallback": {
+      "valid": true,
+      "dir": "bogus",
+      "unit": "C",
+      "toAF": true,
+      "srcTemp": 200.0,
+      "srcC": 200.0,
+      "srcTimeMin": 25.0,
+      "srcTimeSec": 1500,
+      "tempC": 185,
+      "tempF": 365,
+      "rangeC": [
+        180,
+        185
+      ],
+      "rangeF": [
+        355,
+        365
+      ],
+      "totalSec": 1200,
+      "secLo": 1125,
+      "secHi": 1275,
+      "savedSec": 300,
+      "savedPct": 20.0,
+      "halfFrac": 0.5,
+      "shakeSec": 600,
+      "tempDelta": -15,
+      "tempLo": -20,
+      "tempHi": -15,
+      "timeFactor": 0.8,
+      "timeLo": 0.75,
+      "timeHi": 0.85,
+      "foodKey": "meat",
+      "foodTime": 1.0,
+      "foodTemp": 0,
+      "basketKey": "single",
+      "basketFactor": 1.0
+    },
+    "mw_egg": {
+      "valid": true,
+      "w1": 700.0,
+      "w2": 1000.0,
+      "t1": 180,
+      "t2": 126,
+      "t2raw": 126.0,
+      "checkSec": 113,
+      "stirSec": 63,
+      "ratio": 1.4285714285714286,
+      "pctChange": -30.0,
+      "energy": 126000.0,
+      "energyMy": 126000.0,
+      "faster": true,
+      "slower": false,
+      "same": false
+    },
+    "mw_500_1200": {
+      "valid": true,
+      "w1": 500.0,
+      "w2": 1200.0,
+      "t1": 300,
+      "t2": 125,
+      "t2raw": 125.0,
+      "checkSec": 113,
+      "stirSec": 63,
+      "ratio": 2.4,
+      "pctChange": -58.333333333333336,
+      "energy": 150000.0,
+      "energyMy": 150000.0,
+      "faster": true,
+      "slower": false,
+      "same": false
+    },
+    "mw_1000_700": {
+      "valid": true,
+      "w1": 1000.0,
+      "w2": 700.0,
+      "t1": 120,
+      "t2": 171,
+      "t2raw": 171.42857142857142,
+      "checkSec": 154,
+      "stirSec": 86,
+      "ratio": 0.7,
+      "pctChange": 42.5,
+      "energy": 120000.0,
+      "energyMy": 119700.0,
+      "faster": false,
+      "slower": true,
+      "same": false
+    },
+    "mw_same": {
+      "valid": true,
+      "w1": 800.0,
+      "w2": 800.0,
+      "t1": 150,
+      "t2": 150,
+      "t2raw": 150.0,
+      "checkSec": 135,
+      "stirSec": 75,
+      "ratio": 1.0,
+      "pctChange": 0.0,
+      "energy": 120000.0,
+      "energyMy": 120000.0,
+      "faster": false,
+      "slower": false,
+      "same": true
+    },
+    "mw_seconds": {
+      "valid": true,
+      "w1": 800.0,
+      "w2": 1000.0,
+      "t1": 45,
+      "t2": 36,
+      "t2raw": 36.0,
+      "checkSec": 32,
+      "stirSec": 18,
+      "ratio": 1.25,
+      "pctChange": -20.0,
+      "energy": 36000.0,
+      "energyMy": 36000.0,
+      "faster": true,
+      "slower": false,
+      "same": false
+    },
+    "mw_popcorn": {
+      "valid": true,
+      "w1": 1000.0,
+      "w2": 700.0,
+      "t1": 150,
+      "t2": 214,
+      "t2raw": 214.28571428571428,
+      "checkSec": 193,
+      "stirSec": 107,
+      "ratio": 0.7,
+      "pctChange": 42.66666666666667,
+      "energy": 150000.0,
+      "energyMy": 149800.0,
+      "faster": false,
+      "slower": true,
+      "same": false
+    },
+    "mw_min1": {
+      "valid": true,
+      "w1": 500.0,
+      "w2": 1200.0,
+      "t1": 1,
+      "t2": 1,
+      "t2raw": 0.4166666666666667,
+      "checkSec": 1,
+      "stirSec": 1,
+      "ratio": 2.4,
+      "pctChange": 0.0,
+      "energy": 500.0,
+      "energyMy": 1200.0,
+      "faster": true,
+      "slower": false,
+      "same": false
+    },
+    "mw_700": {
+      "valid": true,
+      "w1": 700.0,
+      "w2": 700.0,
+      "t1": 180,
+      "t2": 180,
+      "t2raw": 180.0,
+      "checkSec": 162,
+      "stirSec": 90,
+      "ratio": 1.0,
+      "pctChange": 0.0,
+      "energy": 126000.0,
+      "energyMy": 126000.0,
+      "faster": false,
+      "slower": false,
+      "same": true
+    },
+    "mw_600": {
+      "valid": true,
+      "w1": 1000.0,
+      "w2": 600.0,
+      "t1": 180,
+      "t2": 300,
+      "t2raw": 300.0,
+      "checkSec": 270,
+      "stirSec": 150,
+      "ratio": 0.6,
+      "pctChange": 66.66666666666666,
+      "energy": 180000.0,
+      "energyMy": 180000.0,
+      "faster": false,
+      "slower": true,
+      "same": false
+    }
+  },
+  "checks": [
+    {
+      "name": "round5(392) = 390",
+      "pass": true,
+      "detail": "got=390 expected=390"
+    },
+    {
+      "name": "round5(302) = 300",
+      "pass": true,
+      "detail": "got=300 expected=300"
+    },
+    {
+      "name": "round5(347) = 345",
+      "pass": true,
+      "detail": "got=345 expected=345"
+    },
+    {
+      "name": "round5(374) = 375",
+      "pass": true,
+      "detail": "got=375 expected=375"
+    },
+    {
+      "name": "round5(-13) = -15",
+      "pass": true,
+      "detail": "got=-15 expected=-15"
+    },
+    {
+      "name": "c_to_f(200) = 392",
+      "pass": true,
+      "detail": "got=392.0 expected=392.0"
+    },
+    {
+      "name": "f_to_c(400) = 204.4444",
+      "pass": true,
+      "detail": "got=204.44444444444446 expected=204.44444444444446"
+    },
+    {
+      "name": "fmt_clock(1200) = 20:00",
+      "pass": true,
+      "detail": "got='20:00' expected='20:00'"
+    },
+    {
+      "name": "fmt_clock(126) = 2:06",
+      "pass": true,
+      "detail": "got='2:06' expected='2:06'"
+    },
+    {
+      "name": "fmt_clock(1056) = 17:36",
+      "pass": true,
+      "detail": "got='17:36' expected='17:36'"
+    },
+    {
+      "name": "fmt_clock(3661) = 1:01:01",
+      "pass": true,
+      "detail": "got='1:01:01' expected='1:01:01'"
+    },
+    {
+      "name": "fmt_clock(0) = 0:00",
+      "pass": true,
+      "detail": "got='0:00' expected='0:00'"
+    },
+    {
+      "name": "af default tempC 185",
+      "pass": true,
+      "detail": "got=185 expected=185"
+    },
+    {
+      "name": "af default tempF 365",
+      "pass": true,
+      "detail": "got=365 expected=365"
+    },
+    {
+      "name": "af default rangeC [180,185]",
+      "pass": true,
+      "detail": "got=[180, 185] expected=[180, 185]"
+    },
+    {
+      "name": "af default rangeF [355,365]",
+      "pass": true,
+      "detail": "got=[355, 365] expected=[355, 365]"
+    },
+    {
+      "name": "af default totalSec 1200 (20:00)",
+      "pass": true,
+      "detail": "got=1200 expected=1200"
+    },
+    {
+      "name": "af default secLo 1125 (18:45)",
+      "pass": true,
+      "detail": "got=1125 expected=1125"
+    },
+    {
+      "name": "af default secHi 1275 (21:15)",
+      "pass": true,
+      "detail": "got=1275 expected=1275"
+    },
+    {
+      "name": "af default savedSec 300",
+      "pass": true,
+      "detail": "got=300 expected=300"
+    },
+    {
+      "name": "af default savedPct 20",
+      "pass": true,
+      "detail": "got=20.0 expected=20.0"
+    },
+    {
+      "name": "af default shakeSec 600 (10:00)",
+      "pass": true,
+      "detail": "got=600 expected=600"
+    },
+    {
+      "name": "af default halfFrac 0.5",
+      "pass": true,
+      "detail": "got=0.5 expected=0.5"
+    },
+    {
+      "name": "af frozen totalSec 1320 (22:00)",
+      "pass": true,
+      "detail": "got=1320 expected=1320"
+    },
+    {
+      "name": "af frozen secLo 1238",
+      "pass": true,
+      "detail": "got=1238 expected=1238"
+    },
+    {
+      "name": "af frozen secHi 1403",
+      "pass": true,
+      "detail": "got=1403 expected=1403"
+    },
+    {
+      "name": "af frozen savedSec 180",
+      "pass": true,
+      "detail": "got=180 expected=180"
+    },
+    {
+      "name": "af frozen savedPct 12",
+      "pass": true,
+      "detail": "got=12.0 expected=12.0"
+    },
+    {
+      "name": "af veg totalSec 1080 (18:00)",
+      "pass": true,
+      "detail": "got=1080 expected=1080"
+    },
+    {
+      "name": "af veg secLo 1013",
+      "pass": true,
+      "detail": "got=1013 expected=1013"
+    },
+    {
+      "name": "af veg secHi 1148",
+      "pass": true,
+      "detail": "got=1148 expected=1148"
+    },
+    {
+      "name": "af baking tempC 155",
+      "pass": true,
+      "detail": "got=155 expected=155"
+    },
+    {
+      "name": "af baking tempF 310",
+      "pass": true,
+      "detail": "got=310 expected=310"
+    },
+    {
+      "name": "af baking rangeC [150,155]",
+      "pass": true,
+      "detail": "got=[150, 155] expected=[150, 155]"
+    },
+    {
+      "name": "af baking rangeF [300,310]",
+      "pass": true,
+      "detail": "got=[300, 310] expected=[300, 310]"
+    },
+    {
+      "name": "af baking totalSec 1584 (26:24)",
+      "pass": true,
+      "detail": "got=1584 expected=1584"
+    },
+    {
+      "name": "af baking secLo 1485 (24:45)",
+      "pass": true,
+      "detail": "got=1485 expected=1485"
+    },
+    {
+      "name": "af baking secHi 1683 (28:03)",
+      "pass": true,
+      "detail": "got=1683 expected=1683"
+    },
+    {
+      "name": "af baking shakeSec 1056 (17:36)",
+      "pass": true,
+      "detail": "got=1056 expected=1056"
+    },
+    {
+      "name": "af baking halfFrac 2/3",
+      "pass": true,
+      "detail": "got=0.6666666666666666 expected=0.6666666666666666"
+    },
+    {
+      "name": "af conv2af tempC 190",
+      "pass": true,
+      "detail": "got=190 expected=190"
+    },
+    {
+      "name": "af conv2af tempF 375",
+      "pass": true,
+      "detail": "got=375 expected=375"
+    },
+    {
+      "name": "af conv2af rangeC [185,190]",
+      "pass": true,
+      "detail": "got=[185, 190] expected=[185, 190]"
+    },
+    {
+      "name": "af conv2af rangeF [365,375]",
+      "pass": true,
+      "detail": "got=[365, 375] expected=[365, 375]"
+    },
+    {
+      "name": "af conv2af totalSec 1275 (21:15)",
+      "pass": true,
+      "detail": "got=1275 expected=1275"
+    },
+    {
+      "name": "af conv2af secLo 1200",
+      "pass": true,
+      "detail": "got=1200 expected=1200"
+    },
+    {
+      "name": "af conv2af secHi 1350",
+      "pass": true,
+      "detail": "got=1350 expected=1350"
+    },
+    {
+      "name": "af conv2af shakeSec 638",
+      "pass": true,
+      "detail": "got=638 expected=638"
+    },
+    {
+      "name": "af af2oven tempC 200",
+      "pass": true,
+      "detail": "got=200 expected=200"
+    },
+    {
+      "name": "af af2oven tempF 390",
+      "pass": true,
+      "detail": "got=390 expected=390"
+    },
+    {
+      "name": "af af2oven rangeC [200,205]",
+      "pass": true,
+      "detail": "got=[200, 205] expected=[200, 205]"
+    },
+    {
+      "name": "af af2oven rangeF [390,400]",
+      "pass": true,
+      "detail": "got=[390, 400] expected=[390, 400]"
+    },
+    {
+      "name": "af af2oven totalSec 1500 (25:00)",
+      "pass": true,
+      "detail": "got=1500 expected=1500"
+    },
+    {
+      "name": "af af2oven savedSec -300",
+      "pass": true,
+      "detail": "got=-300 expected=-300"
+    },
+    {
+      "name": "af af2oven savedPct -25",
+      "pass": true,
+      "detail": "got=-25.0 expected=-25.0"
+    },
+    {
+      "name": "af af2oven foodKey None (not applied)",
+      "pass": true,
+      "detail": "got=None expected=None"
+    },
+    {
+      "name": "af af2oven foodTime 1.0",
+      "pass": true,
+      "detail": "got=1.0 expected=1.0"
+    },
+    {
+      "name": "af af2oven basketFactor 1.0",
+      "pass": true,
+      "detail": "got=1.0 expected=1.0"
+    },
+    {
+      "name": "af af2oven secLo 1412",
+      "pass": true,
+      "detail": "got=1412 expected=1412"
+    },
+    {
+      "name": "af af2oven secHi 1600",
+      "pass": true,
+      "detail": "got=1600 expected=1600"
+    },
+    {
+      "name": "af af2conv tempC 200",
+      "pass": true,
+      "detail": "got=200 expected=200"
+    },
+    {
+      "name": "af af2conv totalSec 1500 (round trip of conv2af 25 min)",
+      "pass": true,
+      "detail": "got=1500 expected=1500"
+    },
+    {
+      "name": "af af2conv rangeC [200,205]",
+      "pass": true,
+      "detail": "got=[200, 205] expected=[200, 205]"
+    },
+    {
+      "name": "af af2conv secLo 1417",
+      "pass": true,
+      "detail": "got=1417 expected=1417"
+    },
+    {
+      "name": "af af2conv secHi 1594",
+      "pass": true,
+      "detail": "got=1594 expected=1594"
+    },
+    {
+      "name": "af °F input tempC 190",
+      "pass": true,
+      "detail": "got=190 expected=190"
+    },
+    {
+      "name": "af °F input tempF 375",
+      "pass": true,
+      "detail": "got=375 expected=375"
+    },
+    {
+      "name": "af °F input rangeC [185,190]",
+      "pass": true,
+      "detail": "got=[185, 190] expected=[185, 190]"
+    },
+    {
+      "name": "af °F input rangeF [365,375]",
+      "pass": true,
+      "detail": "got=[365, 375] expected=[365, 375]"
+    },
+    {
+      "name": "af °F input totalSec 1440 (24:00)",
+      "pass": true,
+      "detail": "got=1440 expected=1440"
+    },
+    {
+      "name": "af °F input shakeSec 720 (12:00)",
+      "pass": true,
+      "detail": "got=720 expected=720"
+    },
+    {
+      "name": "af °F input savedSec 360",
+      "pass": true,
+      "detail": "got=360 expected=360"
+    },
+    {
+      "name": "af °F input srcC 204.4444",
+      "pass": true,
+      "detail": "got=204.44444444444446 expected=204.44444444444446"
+    },
+    {
+      "name": "af °F baking tempC 150",
+      "pass": true,
+      "detail": "got=150 expected=150"
+    },
+    {
+      "name": "af °F baking tempF 305",
+      "pass": true,
+      "detail": "got=305 expected=305"
+    },
+    {
+      "name": "af °F baking totalSec 1584",
+      "pass": true,
+      "detail": "got=1584 expected=1584"
+    },
+    {
+      "name": "af full+frozen totalSec 1650 (27:30)",
+      "pass": true,
+      "detail": "got=1650 expected=1650"
+    },
+    {
+      "name": "af full+frozen secLo 1547",
+      "pass": true,
+      "detail": "got=1547 expected=1547"
+    },
+    {
+      "name": "af full+frozen secHi 1753",
+      "pass": true,
+      "detail": "got=1753 expected=1753"
+    },
+    {
+      "name": "af full+frozen savedSec -150",
+      "pass": true,
+      "detail": "got=-150 expected=-150"
+    },
+    {
+      "name": "af full+frozen savedPct -10",
+      "pass": true,
+      "detail": "got=-10.0 expected=-10.0"
+    },
+    {
+      "name": "af half basket totalSec 1320 (22:00)",
+      "pass": true,
+      "detail": "got=1320 expected=1320"
+    },
+    {
+      "name": "af boundary tempC 175",
+      "pass": true,
+      "detail": "got=175 expected=175"
+    },
+    {
+      "name": "af boundary tempF 345",
+      "pass": true,
+      "detail": "got=345 expected=345"
+    },
+    {
+      "name": "af boundary totalSec 480 (8:00)",
+      "pass": true,
+      "detail": "got=480 expected=480"
+    },
+    {
+      "name": "af conv 375°F tempC 180",
+      "pass": true,
+      "detail": "got=180 expected=180"
+    },
+    {
+      "name": "af conv 375°F tempF 355",
+      "pass": true,
+      "detail": "got=355 expected=355"
+    },
+    {
+      "name": "af conv 375°F totalSec 1020 (17:00)",
+      "pass": true,
+      "detail": "got=1020 expected=1020"
+    },
+    {
+      "name": "af af2oven 400°F tempC 220",
+      "pass": true,
+      "detail": "got=220 expected=220"
+    },
+    {
+      "name": "af af2oven 400°F tempF 425",
+      "pass": true,
+      "detail": "got=425 expected=425"
+    },
+    {
+      "name": "af af2oven 400°F rangeC [220,225]",
+      "pass": true,
+      "detail": "got=[220, 225] expected=[220, 225]"
+    },
+    {
+      "name": "af af2oven 400°F rangeF [425,435]",
+      "pass": true,
+      "detail": "got=[425, 435] expected=[425, 435]"
+    },
+    {
+      "name": "af af2oven 400°F totalSec 1500",
+      "pass": true,
+      "detail": "got=1500 expected=1500"
+    },
+    {
+      "name": "round trip tempC back to 200",
+      "pass": true,
+      "detail": "got=200 expected=200"
+    },
+    {
+      "name": "round trip totalSec back to 1500",
+      "pass": true,
+      "detail": "got=1500 expected=1500"
+    },
+    {
+      "name": "conv round trip tempC back to 200",
+      "pass": true,
+      "detail": "got=200 expected=200"
+    },
+    {
+      "name": "conv round trip totalSec back to 1500",
+      "pass": true,
+      "detail": "got=1500 expected=1500"
+    },
+    {
+      "name": "af invalid: time 0 → None",
+      "pass": true,
+      "detail": "got=None expected=None"
+    },
+    {
+      "name": "af invalid: temp 0 → None",
+      "pass": true,
+      "detail": "got=None expected=None"
+    },
+    {
+      "name": "af invalid: negative temp → None",
+      "pass": true,
+      "detail": "got=None expected=None"
+    },
+    {
+      "name": "af fallback dir oven2af total 1200",
+      "pass": true,
+      "detail": "got=1200 expected=1200"
+    },
+    {
+      "name": "af fallback food meat",
+      "pass": true,
+      "detail": "got='meat' expected='meat'"
+    },
+    {
+      "name": "mw 700W 3:00 → 1000W t2 126 (2:06)",
+      "pass": true,
+      "detail": "got=126 expected=126"
+    },
+    {
+      "name": "mw egg checkSec 113 (1:53)",
+      "pass": true,
+      "detail": "got=113 expected=113"
+    },
+    {
+      "name": "mw egg stirSec 63 (1:03)",
+      "pass": true,
+      "detail": "got=63 expected=63"
+    },
+    {
+      "name": "mw egg ratio 1.42857",
+      "pass": true,
+      "detail": "got=1.4285714285714286 expected=1.4285714285714286"
+    },
+    {
+      "name": "mw egg pctChange -30",
+      "pass": true,
+      "detail": "got=-30.0 expected=-30.0"
+    },
+    {
+      "name": "mw egg energy 126000",
+      "pass": true,
+      "detail": "got=126000.0 expected=126000"
+    },
+    {
+      "name": "mw egg faster",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mw 500W 5:00 → 1200W t2 125",
+      "pass": true,
+      "detail": "got=125 expected=125"
+    },
+    {
+      "name": "mw 500W checkSec 113",
+      "pass": true,
+      "detail": "got=113 expected=113"
+    },
+    {
+      "name": "mw 500W stirSec 63",
+      "pass": true,
+      "detail": "got=63 expected=63"
+    },
+    {
+      "name": "mw 500W energy 150000",
+      "pass": true,
+      "detail": "got=150000.0 expected=150000"
+    },
+    {
+      "name": "mw 1000W 2:00 → 700W t2 171 (2:51)",
+      "pass": true,
+      "detail": "got=171 expected=171"
+    },
+    {
+      "name": "mw 1000W→700W checkSec 154",
+      "pass": true,
+      "detail": "got=154 expected=154"
+    },
+    {
+      "name": "mw 1000W→700W stirSec 86",
+      "pass": true,
+      "detail": "got=86 expected=86"
+    },
+    {
+      "name": "mw 1000W→700W pctChange 42.5",
+      "pass": true,
+      "detail": "got=42.5 expected=42.5"
+    },
+    {
+      "name": "mw 1000W→700W slower",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mw same watt t2 150",
+      "pass": true,
+      "detail": "got=150 expected=150"
+    },
+    {
+      "name": "mw same flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mw same pct 0 (int)",
+      "pass": true,
+      "detail": "got=0 expected=0"
+    },
+    {
+      "name": "mw 800W 45s → 1000W t2 36",
+      "pass": true,
+      "detail": "got=36 expected=36"
+    },
+    {
+      "name": "mw 800W 45s checkSec 32",
+      "pass": true,
+      "detail": "got=32 expected=32"
+    },
+    {
+      "name": "mw 800W 45s stirSec 18",
+      "pass": true,
+      "detail": "got=18 expected=18"
+    },
+    {
+      "name": "mw popcorn 1000W 2:30 → 700W t2 214 (3:34)",
+      "pass": true,
+      "detail": "got=214 expected=214"
+    },
+    {
+      "name": "mw popcorn checkSec 193",
+      "pass": true,
+      "detail": "got=193 expected=193"
+    },
+    {
+      "name": "mw popcorn stirSec 107",
+      "pass": true,
+      "detail": "got=107 expected=107"
+    },
+    {
+      "name": "mw 1 s min clamp → 1",
+      "pass": true,
+      "detail": "got=1 expected=1"
+    },
+    {
+      "name": "mw 1 s checkSec clamp → 1",
+      "pass": true,
+      "detail": "got=1 expected=1"
+    },
+    {
+      "name": "mw 1 s stirSec clamp → 1",
+      "pass": true,
+      "detail": "got=1 expected=1"
+    },
+    {
+      "name": "mw 700W 3:00 → 700W t2 180",
+      "pass": true,
+      "detail": "got=180 expected=180"
+    },
+    {
+      "name": "mw 1000W 3:00 → 600W t2 300 (5:00)",
+      "pass": true,
+      "detail": "got=300 expected=300"
+    },
+    {
+      "name": "mw 1000W→600W pctChange 66.666",
+      "pass": true,
+      "detail": "got=66.66666666666666 expected=66.66666666666666"
+    },
+    {
+      "name": "mw invalid: myWatt 0 → None",
+      "pass": true,
+      "detail": "got=None expected=None"
+    },
+    {
+      "name": "mw invalid: time 0 → None",
+      "pass": true,
+      "detail": "got=None expected=None"
+    },
+    {
+      "name": "mw invalid: srcWatt 0 → None",
+      "pass": true,
+      "detail": "got=None expected=None"
+    },
+    {
+      "name": "preset egg at 1000W = 126 s (2:06)",
+      "pass": true,
+      "detail": "got=126 expected=126"
+    },
+    {
+      "name": "preset soyRice at 1000W = 84 s (1:24)",
+      "pass": true,
+      "detail": "got=84 expected=84"
+    },
+    {
+      "name": "preset frozenRice at 1000W = 105 s (1:45)",
+      "pass": true,
+      "detail": "got=105 expected=105"
+    },
+    {
+      "name": "preset potato at 1000W = 168 s (2:48)",
+      "pass": true,
+      "detail": "got=168 expected=168"
+    },
+    {
+      "name": "preset milk at 1000W = 63 s (1:03)",
+      "pass": true,
+      "detail": "got=63 expected=63"
+    },
+    {
+      "name": "preset popcorn at 700W = 214 s (3:34)",
+      "pass": true,
+      "detail": "got=214 expected=214"
+    },
+    {
+      "name": "guide ids count 20",
+      "pass": true,
+      "detail": "got=20 expected=20"
+    },
+    {
+      "name": "guides: 20 entries",
+      "pass": true,
+      "detail": "got=20 expected=20"
+    },
+    {
+      "name": "guides category frozen = 5",
+      "pass": true,
+      "detail": "got=5 expected=5"
+    },
+    {
+      "name": "guides category meat = 6",
+      "pass": true,
+      "detail": "got=6 expected=6"
+    },
+    {
+      "name": "guides category veg = 5",
+      "pass": true,
+      "detail": "got=5 expected=5"
+    },
+    {
+      "name": "guides category easy = 4",
+      "pass": true,
+      "detail": "got=4 expected=4"
+    },
+    {
+      "name": "guides safe values parsed 20",
+      "pass": true,
+      "detail": "got=20 expected=20"
+    },
+    {
+      "name": "guide safe null allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide safe (74, 165) is a USDA pair",
+      "pass": true,
+      "detail": "(74, 165)"
+    },
+    {
+      "name": "guide safe (74, 165) is a USDA pair",
+      "pass": true,
+      "detail": "(74, 165)"
+    },
+    {
+      "name": "guide safe (74, 165) is a USDA pair",
+      "pass": true,
+      "detail": "(74, 165)"
+    },
+    {
+      "name": "guide safe (71, 160) is a USDA pair",
+      "pass": true,
+      "detail": "(71, 160)"
+    },
+    {
+      "name": "guide safe (74, 165) is a USDA pair",
+      "pass": true,
+      "detail": "(74, 165)"
+    },
+    {
+      "name": "guide safe (74, 165) is a USDA pair",
+      "pass": true,
+      "detail": "(74, 165)"
+    },
+    {
+      "name": "guide safe (74, 165) is a USDA pair",
+      "pass": true,
+      "detail": "(74, 165)"
+    },
+    {
+      "name": "guide safe (63, 145) is a USDA pair",
+      "pass": true,
+      "detail": "(63, 145)"
+    },
+    {
+      "name": "guide safe (63, 145) is a USDA pair",
+      "pass": true,
+      "detail": "(63, 145)"
+    },
+    {
+      "name": "guide safe (63, 145) is a USDA pair",
+      "pass": true,
+      "detail": "(63, 145)"
+    },
+    {
+      "name": "guide safe null allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide safe null allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide safe null allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide safe null allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide safe null allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide safe null allowed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "guide safe (71, 160) is a USDA pair",
+      "pass": true,
+      "detail": "(71, 160)"
+    },
+    {
+      "name": "guide safe (71, 160) is a USDA pair",
+      "pass": true,
+      "detail": "(71, 160)"
+    },
+    {
+      "name": "guide safe (74, 165) is a USDA pair",
+      "pass": true,
+      "detail": "(74, 165)"
+    },
+    {
+      "name": "guides with air fryer settings: 18",
+      "pass": true,
+      "detail": "got=18 expected=18"
+    },
+    {
+      "name": "guide air fryer temps within 120–220°C",
+      "pass": true,
+      "detail": "[200, 200, 190, 190, 200, 190, 200, 200, 190, 190, 200, 190, 200, 200, 190, 190, 180, 150]"
+    },
+    {
+      "name": "guides with oven settings: 18",
+      "pass": true,
+      "detail": "got=18 expected=18"
+    },
+    {
+      "name": "guide oven temps within 150–240°C",
+      "pass": true,
+      "detail": "[220, 220, 220, 220, 220, 210, 220, 220, 210, 200, 200, 220, 210, 220, 210, 220, 200, 160]"
+    },
+    {
+      "name": "guide pair sanity af<200> oven<220>",
+      "pass": true,
+      "detail": "afC: 200, afMin: [16, 20], ovenC: 220, ovenMin: [22, 26]"
+    },
+    {
+      "name": "guide pair sanity af<200> oven<220>",
+      "pass": true,
+      "detail": "afC: 200, afMin: [10, 12], ovenC: 220, ovenMin: [12, 15]"
+    },
+    {
+      "name": "guide pair sanity af<190> oven<220>",
+      "pass": true,
+      "detail": "afC: 190, afMin: [8, 10], ovenC: 220, ovenMin: [12, 15]"
+    },
+    {
+      "name": "guide pair sanity af<190> oven<220>",
+      "pass": true,
+      "detail": "afC: 190, afMin: [8, 10], ovenC: 220, ovenMin: [10, 12]"
+    },
+    {
+      "name": "guide pair sanity af<200> oven<220>",
+      "pass": true,
+      "detail": "afC: 200, afMin: [12, 15], ovenC: 220, ovenMin: [16, 20]"
+    },
+    {
+      "name": "guide pair sanity af<190> oven<210>",
+      "pass": true,
+      "detail": "afC: 190, afMin: [15, 18], ovenC: 210, ovenMin: [20, 25]"
+    },
+    {
+      "name": "guide pair sanity af<200> oven<220>",
+      "pass": true,
+      "detail": "afC: 200, afMin: [20, 25], ovenC: 220, ovenMin: [30, 35]"
+    },
+    {
+      "name": "guide pair sanity af<200> oven<220>",
+      "pass": true,
+      "detail": "afC: 200, afMin: [18, 22], ovenC: 220, ovenMin: [25, 30]"
+    },
+    {
+      "name": "guide pair sanity af<190> oven<210>",
+      "pass": true,
+      "detail": "afC: 190, afMin: [15, 18], ovenC: 210, ovenMin: [20, 25]"
+    },
+    {
+      "name": "guide pair sanity af<190> oven<200>",
+      "pass": true,
+      "detail": "afC: 190, afMin: [9, 12], ovenC: 200, ovenMin: [12, 15]"
+    },
+    {
+      "name": "guide pair sanity af<200> oven<200>",
+      "pass": true,
+      "detail": "afC: 200, afMin: [10, 14], ovenC: 200, ovenMin: [6, 10]"
+    },
+    {
+      "name": "guide pair sanity af<190> oven<220>",
+      "pass": true,
+      "detail": "afC: 190, afMin: [8, 10], ovenC: 220, ovenMin: [15, 18]"
+    },
+    {
+      "name": "guide pair sanity af<200> oven<210>",
+      "pass": true,
+      "detail": "afC: 200, afMin: [15, 18], ovenC: 210, ovenMin: [25, 30]"
+    },
+    {
+      "name": "guide pair sanity af<200> oven<220>",
+      "pass": true,
+      "detail": "afC: 200, afMin: [15, 20], ovenC: 220, ovenMin: [25, 30]"
+    },
+    {
+      "name": "guide pair sanity af<190> oven<210>",
+      "pass": true,
+      "detail": "afC: 190, afMin: [8, 10], ovenC: 210, ovenMin: [12, 15]"
+    },
+    {
+      "name": "guide pair sanity af<190> oven<220>",
+      "pass": true,
+      "detail": "afC: 190, afMin: [6, 8], ovenC: 220, ovenMin: [10, 12]"
+    },
+    {
+      "name": "guide pair sanity af<180> oven<200>",
+      "pass": true,
+      "detail": "afC: 180, afMin: [30, 35], ovenC: 200, ovenMin: [45, 55]"
+    },
+    {
+      "name": "guide pair sanity af<150> oven<160>",
+      "pass": true,
+      "detail": "afC: 150, afMin: [14, 16], ovenC: 160, ovenMin: [25, 30]"
+    },
+    {
+      "name": "guides with microwave settings: 2",
+      "pass": true,
+      "detail": "got=2 expected=2"
+    },
+    {
+      "name": "microwave presets: 6",
+      "pass": true,
+      "detail": "got=6 expected=6"
+    },
+    {
+      "name": "MW preset watt options are valid select values",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "egg note example 1000W 2:06",
+      "pass": true,
+      "detail": "got='2:06' expected='2:06'"
+    },
+    {
+      "name": "soy rice example 1000W 1:24",
+      "pass": true,
+      "detail": "got='1:24' expected='1:24'"
+    },
+    {
+      "name": "frozen rice 1000W 1:45",
+      "pass": true,
+      "detail": "got='1:45' expected='1:45'"
+    }
+  ]
+}

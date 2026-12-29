@@ -1,0 +1,39 @@
+{
+  "name": "Air Fryer, Oven & Microwave Converter Lab — Oven ↔ Air Fryer Time & Temp, Microwave Watt, Cook Cheat Sheet & Timer",
+  "short_name": "Air Fryer Lab",
+  "description": "Convert oven time and temperature to air fryer settings (and back), adjust microwave time for any wattage, look up cook times with USDA safe internal temperatures, and run kitchen timers with shake alerts. Works offline.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "en",
+  "dir": "ltr",
+  "theme_color": "#c2410c",
+  "background_color": "#fffaf5",
+  "categories": [
+    "food",
+    "utilities",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

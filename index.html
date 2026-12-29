@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    window.__afmErrors = [];
+    window.addEventListener('error', function (e) { window.__afmErrors.push(String(e.message || e.error || e)); });
+    window.addEventListener('unhandledrejection', function (e) { window.__afmErrors.push('rejection: ' + String(e.reason)); });
+  </script>
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DNGVSZ3SN9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DNGVSZ3SN9');
+  </script>
+  <meta name="google-site-verification" content="7sjiQkniqBEq8O-aoL6-lUir7AMXsJ01keIUMbL_LYg">
+  <title>Air Fryer, Oven &amp; Microwave Converter Lab — Oven ↔ Air Fryer Time &amp; Temp, Microwave Watt, Cook Cheat Sheet &amp; Timer</title>
+  <meta name="description" content="Convert oven time and temperature to air fryer settings (and back), adjust microwave time for any wattage (t2 = t1 × W1 ÷ W2), look up air fryer, oven and microwave times with USDA safe internal temperatures for 20 foods, and run up to 3 kitchen timers with halfway shake alerts. Works in your browser.">
+  <meta name="robots" content="index,follow">
+  <meta name="keywords" content="air fryer converter, oven to air fryer, air fryer time and temperature, convection oven to air fryer, air fryer to oven, microwave watt calculator, microwave time converter, 700w to 1000w, air fryer cheat sheet, cooking time chart, safe internal temperature, USDA temperature, chicken temperature, kitchen timer, oven timer, 에어프라이어 변환, 오븐 에어프라이어 시간, 온도 변환, 전자레인지 와트 계산, 700W 1000W 변환, 에어프라이어 조리시간, 조리시간 치트시트, 안전 내부온도, 주방 타이머">
+  <link rel="canonical" href="https://come0100-jpg.github.io/air-fryer-oven-lab/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Air Fryer, Oven &amp; Microwave Converter Lab">
+  <meta property="og:title" content="Air Fryer, Oven &amp; Microwave Converter Lab — Oven ↔ Air Fryer Time &amp; Temp, Microwave Watt, Cook Cheat Sheet &amp; Timer">
+  <meta property="og:description" content="Oven ↔ air fryer time and temperature converter, microwave watt correction calculator, 20-food cook-time cheat sheet with safe internal temperatures, and a 3-slot kitchen timer with shake reminders.">
+  <meta property="og:url" content="https://come0100-jpg.github.io/air-fryer-oven-lab/">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#c2410c">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c2410c'/%3E%3Crect x='15' y='22' width='34' height='30' rx='6' fill='%23fff'/%3E%3Crect x='20' y='29' width='24' height='11' rx='3' fill='%23ea580c'/%3E%3Ccircle cx='32' cy='46' r='4' fill='%239a3412'/%3E%3Cpath d='M25 16c0-2 2-2 2-4M32 16c0-2 2-2 2-4M39 16c0-2 2-2 2-4' stroke='%23fb923c' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Air Fryer Lab">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="stylesheet" href="style.css?v=20261229a">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Air Fryer, Oven & Microwave Converter Lab — Oven ↔ Air Fryer Time & Temp, Microwave Watt, Cook Cheat Sheet & Timer",
+    "url": "https://come0100-jpg.github.io/air-fryer-oven-lab/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "inLanguage": ["en", "ko"],
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+    "featureList": [
+      "Oven ↔ air fryer time and temperature converter: regular oven → air fryer, convection oven → air fryer, air fryer → oven, air fryer → convection oven, with °C and °F shown together, food-type correction (frozen, meat, vegetables, baking), basket/overlap adjustment and halfway shake or flip time",
+      "Microwave watt correction calculator: t2 = t1 × W1 ÷ W2 for 500–1200 W and custom wattage, safe −10% check time, stir point and recipe presets (steamed egg 700 W 3:00 → 1000 W 2:06, soy butter rice, frozen rice, potato, milk, popcorn)",
+      "Cook-time cheat sheet for 20 foods across frozen, meat, vegetables and easy items with air fryer and oven settings, microwave preset and USDA safe internal temperatures in °C and °F, searchable and filterable",
+      "Browser kitchen timer with up to 3 timer cards, start/pause/reset, halfway shake/flip banner and Web Audio beep, and one-tap Send to Timer from any result",
+      "English and Korean (?lang=ko), dark mode, mobile 390px layout, installable offline web app (PWA)"
+    ],
+    "description": "Free kitchen converter: oven ↔ air fryer time and temperature, microwave watt correction, 20-food cook-time cheat sheet with USDA safe internal temperatures, and a 3-slot kitchen timer. All calculations run in your browser.",
+    "publisher": { "@type": "Organization", "name": "Everyday Smart Living", "url": "https://everydaysmartliving-tips.blogspot.com" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skipLink">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" id="top" aria-label="Air Fryer, Oven &amp; Microwave Converter Lab">
+        <span class="brand-mark" aria-hidden="true">🔥</span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand">Air Fryer, Oven &amp; Microwave Lab</span>
+          <span class="brand-tag" data-i18n="brandTag">Oven ↔ air fryer · Watt converter · Cheat sheet · Timer</span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch language">
+          <span id="lang-label">한국어</span>
+        </button>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <span class="theme-label" id="theme-label" data-i18n="themeDark">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="hero-kicker" data-i18n="heroKicker">Kitchen time &amp; temperature · Air fryer · Oven · Microwave</p>
+        <h1 class="hero-title" data-i18n="heroTitle">Oven recipe, air fryer recipe, or a different-watt microwave? Get the time and temperature right.</h1>
+        <p class="hero-sub" data-i18n="heroSub">Convert oven settings to air fryer time and temperature (and back), rescale any microwave recipe from its wattage to your microwave, check air fryer and oven times with USDA safe internal temperatures for 20 foods, and run up to three kitchen timers with halfway shake alerts.</p>
+        <ul class="hero-chips">
+          <li data-i18n="heroChip1">Oven ↔ air fryer · °C / °F</li>
+          <li data-i18n="heroChip2">Microwave watt correction</li>
+          <li data-i18n="heroChip3">20-food cook cheat sheet</li>
+          <li data-i18n="heroChip4">3 kitchen timers · shake alert</li>
+        </ul>
+        <p class="hero-notice"><span class="notice-mark" aria-hidden="true">i</span><span data-i18n="heroNotice">Conversion rules (oven → air fryer: −15°C / time × 0.80, and the food and basket adjustments) are widely used starting points, not an official standard — every air fryer runs a little differently. Safe internal temperatures follow USDA FSIS guidance. Start checking a few minutes early and adjust to your appliance.</span></p>
+      </div>
+    </section>
+
+    <nav class="tab-nav-wrap" aria-label="Tool tabs">
+      <div class="container">
+        <div class="tab-nav" role="tablist" aria-label="Choose a tool">
+          <button class="tab-btn active" type="button" role="tab" id="tab-btn-airfryer" aria-controls="panel-airfryer" aria-selected="true" data-tab="airfryer">
+            <span class="tab-no">01</span>
+            <span class="tab-text"><span class="tab-name" data-i18n="tabAir">Oven ↔ Air fryer</span><span class="tab-sub" data-i18n="tabAirSub">Time &amp; temperature</span></span>
+          </button>
+          <button class="tab-btn" type="button" role="tab" id="tab-btn-microwave" aria-controls="panel-microwave" aria-selected="false" tabindex="-1" data-tab="microwave">
+            <span class="tab-no">02</span>
+            <span class="tab-text"><span class="tab-name" data-i18n="tabMw">Microwave watts</span><span class="tab-sub" data-i18n="tabMwSub">700 W ↔ 1000 W · presets</span></span>
+          </button>
+          <button class="tab-btn" type="button" role="tab" id="tab-btn-guides" aria-controls="panel-guides" aria-selected="false" tabindex="-1" data-tab="guides">
+            <span class="tab-no">03</span>
+            <span class="tab-text"><span class="tab-name" data-i18n="tabGuides">Cook cheat sheet</span><span class="tab-sub" data-i18n="tabGuidesSub">20 foods · safe temps</span></span>
+          </button>
+          <button class="tab-btn" type="button" role="tab" id="tab-btn-timer" aria-controls="panel-timer" aria-selected="false" tabindex="-1" data-tab="timer">
+            <span class="tab-no">04</span>
+            <span class="tab-text"><span class="tab-name" data-i18n="tabTimer">Timer</span><span class="tab-sub" data-i18n="tabTimerSub">Up to 3 · shake alert</span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===================== TAB 1: Oven ↔ Air fryer ===================== -->
+    <section class="tab-panel active" id="panel-airfryer" data-panel="airfryer" role="tabpanel" aria-labelledby="tab-btn-airfryer">
+      <div class="container">
+        <div class="panel-head">
+          <h2 class="panel-title" data-i18n="afTitle">Oven ↔ air fryer time &amp; temperature converter</h2>
+          <p class="panel-lead" data-i18n="afLead">Enter what the recipe says (temperature and time) and pick the appliance you are converting from and to. Temperatures are shown in °C and °F together, with a food-type correction, a basket/overlap adjustment and the halfway point to shake or flip.</p>
+        </div>
+        <div class="panel-grid">
+          <div class="card">
+            <h3 class="card-title"><span class="step-dot">1</span><span data-i18n="afInputTitle">Recipe and appliances</span></h3>
+            <fieldset class="field">
+              <legend class="field-label" data-i18n="afDirLabel">Conversion direction</legend>
+              <div class="seg seg-dir">
+                <label><input type="radio" name="af-dir" value="oven2af" checked><span><span class="seg-main" data-i18n="afDirOven2af">Oven → Air fryer</span><span class="seg-sub" data-i18n="afDirOven2afSub">standard oven</span></span></label>
+                <label><input type="radio" name="af-dir" value="conv2af"><span><span class="seg-main" data-i18n="afDirConv2af">Convection → Air fryer</span><span class="seg-sub" data-i18n="afDirConv2afSub">fan oven</span></span></label>
+                <label><input type="radio" name="af-dir" value="af2oven"><span><span class="seg-main" data-i18n="afDirAf2oven">Air fryer → Oven</span><span class="seg-sub" data-i18n="afDirAf2ovenSub">standard oven</span></span></label>
+                <label><input type="radio" name="af-dir" value="af2conv"><span><span class="seg-main" data-i18n="afDirAf2conv">Air fryer → Convection</span><span class="seg-sub" data-i18n="afDirAf2convSub">fan oven</span></span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field">
+              <legend class="field-label" data-i18n="afUnitLabel">Temperature unit</legend>
+              <div class="seg">
+                <label><input type="radio" name="af-unit" value="C" checked><span>°C</span></label>
+                <label><input type="radio" name="af-unit" value="F"><span>°F</span></label>
+              </div>
+            </fieldset>
+
+            <div class="field-row">
+              <label class="field">
+                <span class="field-label" data-i18n="afTempLabel">Recipe temperature</span>
+                <span class="field-suffix"><span class="suffix" id="af-temp-unit">°C</span><input type="number" id="af-temp" inputmode="decimal" min="50" max="600" step="5" value="200"></span>
+              </label>
+              <label class="field">
+                <span class="field-label" data-i18n="afTimeLabel">Recipe time</span>
+                <span class="field-suffix"><span class="suffix" data-i18n="afMinUnit">minutes</span><input type="number" id="af-time" inputmode="decimal" min="0.5" max="600" step="0.5" value="25"></span>
+              </label>
+            </div>
+
+            <label class="field" id="af-food-field">
+              <span class="field-label" data-i18n="afFoodLabel">Food type adjustment</span>
+              <select id="af-food">
+                <option value="meat" data-i18n="afFoodMeat">Meat &amp; poultry (no change)</option>
+                <option value="frozen" data-i18n="afFoodFrozen">Frozen convenience food (+10% time)</option>
+                <option value="veg" data-i18n="afFoodVeg">Vegetables (−10% time)</option>
+                <option value="baking" data-i18n="afFoodBaking">Baking (extra −10°C, +10% time)</option>
+              </select>
+              <span class="field-hint" id="af-food-hint" data-i18n="afFoodHint">Frozen food needs a little longer; vegetables cook faster; baking needs a gentler temperature and a little more time so the inside cooks through.</span>
+            </label>
+
+            <label class="field" id="af-basket-field">
+              <span class="field-label" data-i18n="afBasketLabel">Basket size and overlap</span>
+              <select id="af-basket">
+                <option value="single" data-i18n="afBasketSingle">Single layer, no overlap (× 1.00)</option>
+                <option value="half" data-i18n="afBasketHalf">Half full / some overlap (+10% time)</option>
+                <option value="full" data-i18n="afBasketFull">Full / piled up (+25% time — better to cook in batches)</option>
+              </select>
+              <span class="field-hint" data-i18n="afBasketHint">Air fryers work by circulating hot air. If your basket is small and the food is stacked above the rim, cook in two batches instead of piling it in — food in the middle will not crisp evenly.</span>
+            </label>
+
+            <p class="inline-note" data-i18n="afOffHint" id="af-off-hint" hidden>Food-type and basket adjustments apply when converting to an air fryer. When converting from an air fryer to an oven, the recipe time is converted as entered.</p>
+
+            <div class="result-actions">
+              <button class="btn" type="button" id="af-reset" data-i18n="afExampleBtn">Load example</button>
+            </div>
+          </div>
+
+          <div class="card result-card">
+            <div class="result-head">
+              <span class="result-badge" data-i18n="resultBadge">RESULT</span>
+              <h3 class="result-title" id="af-result-title" data-i18n="afResOven2af">Air fryer setting</h3>
+            </div>
+            <div class="result-total">
+              <span class="result-total-label" data-i18n="afOutTempLabel">Converted temperature</span>
+              <span class="result-total-value" id="af-out-temp">185°C / 365°F</span>
+              <span class="result-status" id="af-out-temp-range">Recommended range 180–185°C / 355–365°F</span>
+            </div>
+            <div class="metric-grid">
+              <div class="metric"><span class="metric-label" data-i18n="afOutTimeLabel">Converted time</span><span class="metric-value" id="af-out-time">20:00</span><span class="metric-sub" id="af-out-time-sub">from 25:00</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="afOutTimeRangeLabel">Time range</span><span class="metric-value" id="af-out-time-range">18:45–21:15</span><span class="metric-sub" data-i18n="afOutTimeRangeSub">check within this window</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="afOutSavedLabel">Time saved</span><span class="metric-value" id="af-out-saved">5:00</span><span class="metric-sub" id="af-out-saved-sub">−20%</span></div>
+              <div class="metric"><span class="metric-label" id="af-out-shake-label" data-i18n="afOutShakeLabel">Shake / flip at</span><span class="metric-value" id="af-out-shake">10:00</span><span class="metric-sub" id="af-out-shake-sub">halfway</span></div>
+            </div>
+            <div class="highlight-box">
+              <div class="highlight-row"><span class="highlight-label" data-i18n="afBdSource">Recipe setting</span><span class="highlight-value" id="af-bd-source">Oven · 200°C · 25 min</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="afBdTemp">Temperature change</span><span class="highlight-value" id="af-bd-temp">−15°C (range −20 to −15°C)</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="afBdTime">Time conversion</span><span class="highlight-value" id="af-bd-time">× 0.80 (range × 0.75–0.85)</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="afBdFood">Food adjustment</span><span class="highlight-value" id="af-bd-food">Meat &amp; poultry · × 1.00</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="afBdBasket">Basket / overlap</span><span class="highlight-value" id="af-bd-basket">Single layer · × 1.00</span></div>
+              <div class="highlight-row highlight-row-big"><span class="highlight-label" data-i18n="afBdFinal">Converted setting</span><span class="highlight-value" id="af-bd-final">Air fryer · 185°C · 20:00</span></div>
+              <p class="highlight-sub" id="af-out-note">Tip: start checking 2–3 minutes before the timer ends — air fryers run hot and small batches finish faster.</p>
+            </div>
+            <div class="result-actions">
+              <button class="btn btn-primary" type="button" id="af-send-timer">⏱ <span data-i18n="afSendTimer">Send to Timer</span></button>
+              <button class="btn" type="button" id="af-copy" data-i18n="afCopy">Copy result</button>
+            </div>
+            <p class="result-note" data-i18n="afResNote">Conversions: standard oven → air fryer −15°C (range −20 to −15°C) and time × 0.80 (range × 0.75–0.85); convection oven → air fryer −10°C (range −15 to −10°C) and time × 0.85 (range × 0.80–0.90). Reverse directions use the inverse (+15°C / × 1.25 and +10°C / × 1.176). These are common starting points, not an official standard — every air fryer and oven is different.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TAB 2: Microwave watts ===================== -->
+    <section class="tab-panel" id="panel-microwave" data-panel="microwave" role="tabpanel" aria-labelledby="tab-btn-microwave" hidden>
+      <div class="container">
+        <div class="panel-head">
+          <h2 class="panel-title" data-i18n="mwTitle">Microwave watt correction calculator</h2>
+          <p class="panel-lead" data-i18n="mwLead">A recipe written for 700 W can come out under- or over-cooked in a 1000 W microwave. Enter the wattage the recipe was written for, your microwave's wattage and the recipe time — the time is rescaled by equal energy (t₂ = t₁ × W₁ ÷ W₂) with a safe −10% first check.</p>
+        </div>
+        <div class="panel-grid">
+          <div class="card">
+            <h3 class="card-title"><span class="step-dot">1</span><span data-i18n="mwInputTitle">Recipe and your microwave</span></h3>
+            <p class="preset-label" data-i18n="mwPresetsLabel">Common recipe presets — tap to fill</p>
+            <div class="preset-row" id="mw-presets"></div>
+
+            <div class="field-row">
+              <label class="field">
+                <span class="field-label" data-i18n="mwSrcLabel">Recipe wattage (original)</span>
+                <select id="mw-src">
+                  <option value="500">500 W</option>
+                  <option value="600">600 W</option>
+                  <option value="700" selected>700 W</option>
+                  <option value="800">800 W</option>
+                  <option value="900">900 W</option>
+                  <option value="1000">1000 W</option>
+                  <option value="1100">1100 W</option>
+                  <option value="1200">1200 W</option>
+                  <option value="custom" data-i18n="mwCustomOption">Custom…</option>
+                </select>
+              </label>
+              <label class="field" id="mw-custom-field" hidden>
+                <span class="field-label" data-i18n="mwSrcCustomLabel">Custom recipe watts</span>
+                <input type="number" id="mw-src-custom" inputmode="numeric" min="100" max="3000" step="50" value="700">
+              </label>
+              <label class="field">
+                <span class="field-label" data-i18n="mwMyLabel">Your microwave</span>
+                <span class="field-suffix"><span class="suffix">W</span><input type="number" id="mw-my-watt" inputmode="numeric" min="100" max="3000" step="50" value="1000"></span>
+              </label>
+            </div>
+            <div class="quick-row" id="mw-watt-chips" aria-label="Quick microwave wattage">
+              <button class="quick-chip" type="button" data-mw-watt="600">600 W</button>
+              <button class="quick-chip" type="button" data-mw-watt="700">700 W</button>
+              <button class="quick-chip" type="button" data-mw-watt="800">800 W</button>
+              <button class="quick-chip" type="button" data-mw-watt="1000">1000 W</button>
+              <button class="quick-chip" type="button" data-mw-watt="1200">1200 W</button>
+            </div>
+            <span class="field-hint" data-i18n="mwMyHint">The wattage is usually printed on the back or inside the door of the microwave. If you only see a power level (e.g. 1000 W), that is the number to enter.</span>
+
+            <div class="field-row" style="margin-top:14px">
+              <label class="field">
+                <span class="field-label" data-i18n="mwMinLabel">Recipe time — minutes</span>
+                <input type="number" id="mw-min" inputmode="numeric" min="0" max="99" step="1" value="3">
+              </label>
+              <label class="field">
+                <span class="field-label" data-i18n="mwSecLabel">seconds</span>
+                <input type="number" id="mw-sec" inputmode="numeric" min="0" max="59" step="1" value="0">
+              </label>
+            </div>
+            <p class="inline-note" data-i18n="mwBasisNote">Equal-energy formula: t₂ = t₁ × W₁ ÷ W₂. Energy in joules = W × seconds (700 W × 180 s = 126,000 J). Microwaves also differ in turntable and heating efficiency, so this is a starting point — always check at 90% of the calculated time.</p>
+          </div>
+
+          <div class="card result-card">
+            <div class="result-head">
+              <span class="result-badge" data-i18n="resultBadge">RESULT</span>
+              <h3 class="result-title" data-i18n="mwResultTitle">Your microwave time</h3>
+            </div>
+            <div class="result-total">
+              <span class="result-total-label" id="mw-out-time-label">Time at 1000 W</span>
+              <span class="result-total-value" id="mw-out-time">2:06</span>
+              <span class="result-status" id="mw-out-status">30% shorter than 700 W · 3:00</span>
+            </div>
+            <div class="metric-grid">
+              <div class="metric"><span class="metric-label" data-i18n="mwOutCheckLabel">Check first at 90%</span><span class="metric-value" id="mw-out-check">1:53</span><span class="metric-sub" data-i18n="mwOutCheckSub">stir, then add the rest</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="mwOutStirLabel">Stir at halfway</span><span class="metric-value" id="mw-out-stir">1:03</span><span class="metric-sub" data-i18n="mwOutStirSub">even heating</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="mwOutEnergyLabel">Recipe energy</span><span class="metric-value" id="mw-out-energy">126,000 J</span><span class="metric-sub" id="mw-out-energy-sub">700 W × 180 s</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="mwOutRatioLabel">Power ratio</span><span class="metric-value" id="mw-out-ratio">1.43×</span><span class="metric-sub" id="mw-out-ratio-sub">1000 W ÷ 700 W</span></div>
+            </div>
+            <div class="highlight-box">
+              <div class="highlight-row"><span class="highlight-label" data-i18n="mwBdRecipe">Recipe</span><span class="highlight-value" id="mw-bd-recipe">700 W · 3:00</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="mwBdFormula">Formula</span><span class="highlight-value" id="mw-bd-formula">180 s × 700 ÷ 1000 = 126 s</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="mwBdPlan">Safe check plan</span><span class="highlight-value" id="mw-bd-plan">Check at 1:53 → stir → finish to 2:06</span></div>
+              <div class="highlight-row highlight-row-big"><span class="highlight-label" data-i18n="mwBdFinal">Your time</span><span class="highlight-value" id="mw-bd-final">1000 W · 2:06</span></div>
+              <p class="highlight-sub" id="mw-out-note">Tip: stop at 90% of the time, stir, and test the temperature. If it is not hot enough, add 10–15 seconds at a time.</p>
+            </div>
+            <div class="result-actions">
+              <button class="btn btn-primary" type="button" id="mw-send-timer">⏱ <span data-i18n="mwSendTimer">Send to Timer</span></button>
+              <button class="btn" type="button" id="mw-copy" data-i18n="mwCopy">Copy result</button>
+            </div>
+            <p class="result-note" data-i18n="mwResNote">Microwave safe minimum internal temperatures (USDA): leftovers and reheated dishes 74°C / 165°F; egg dishes 71°C / 160°F. Output wattage varies by model and with food load — treat the result as a starting point and check early.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TAB 3: Cook cheat sheet ===================== -->
+    <section class="tab-panel" id="panel-guides" data-panel="guides" role="tabpanel" aria-labelledby="tab-btn-guides" hidden>
+      <div class="container">
+        <div class="panel-head">
+          <h2 class="panel-title" data-i18n="gdTitle">Cooking time &amp; safe temperature cheat sheet</h2>
+          <p class="panel-lead" data-i18n="gdLead">Starting times for 20 common foods in the air fryer, the oven and the microwave, with USDA safe minimum internal temperatures in °C and °F. Search by food name or filter by category, and send any air fryer time straight to the timer.</p>
+        </div>
+        <div class="gd-toolbar">
+          <div class="gd-search-wrap">
+            <label class="field-label" for="gd-search" data-i18n="gdSearchLabel">Search foods</label>
+            <input type="search" id="gd-search" data-i18n-ph="gdSearchPlaceholder" placeholder="Search: fries, chicken, 감자, 닭…" autocomplete="off">
+          </div>
+          <div>
+            <p class="field-label" data-i18n="gdFilterLabel">Category</p>
+            <div class="seg" id="gd-cats">
+              <label><input type="radio" name="gd-cat" value="all" checked><span data-i18n="gdCatAll">All</span></label>
+              <label><input type="radio" name="gd-cat" value="frozen"><span data-i18n="gdCatFrozen">Frozen</span></label>
+              <label><input type="radio" name="gd-cat" value="meat"><span data-i18n="gdCatMeat">Meat &amp; fish</span></label>
+              <label><input type="radio" name="gd-cat" value="veg"><span data-i18n="gdCatVeg">Vegetables</span></label>
+              <label><input type="radio" name="gd-cat" value="easy"><span data-i18n="gdCatEasy">Easy items</span></label>
+            </div>
+          </div>
+          <p class="gd-count" id="gd-count">20 / 20</p>
+        </div>
+        <div class="gd-grid" id="gd-list"></div>
+        <p class="legal-note" data-i18n="gdDisclaimer">Times are starting points for a single layer in a standard-size air fryer and a preheated oven — thickness, starting temperature and your appliance change the result. Safe internal temperatures are USDA FSIS minimums: poultry 74°C / 165°F; fresh pork, fish and steak 63°C / 145°F with a 3-minute rest; ground meat 71°C / 160°F; egg dishes 71°C / 160°F; reheated leftovers 74°C / 165°F. Use a food thermometer and adjust to your appliance.</p>
+      </div>
+    </section>
+
+    <!-- ===================== TAB 4: Timer ===================== -->
+    <section class="tab-panel" id="panel-timer" data-panel="timer" role="tabpanel" aria-labelledby="tab-btn-timer" hidden>
+      <div class="container">
+        <div class="panel-head">
+          <h2 class="panel-title" data-i18n="tmTitle">Kitchen timer with halfway shake reminder</h2>
+          <p class="panel-lead" data-i18n="tmLead">Add up to three timers at once. Each timer can remind you about halfway through (shake, flip, rotate or stir) and beeps when it finishes — a banner also shows on screen in case your phone is on silent. Send a converted time here in one tap from the converter or the cheat sheet.</p>
+        </div>
+        <div class="timer-layout">
+          <div class="card">
+            <h3 class="card-title"><span class="step-dot">1</span><span data-i18n="tmInputTitle">New timer</span></h3>
+            <label class="field">
+              <span class="field-label" data-i18n="tmLabelLabel">Label (optional)</span>
+              <input type="text" id="tm-label" maxlength="40" data-i18n-ph="tmLabelPlaceholder" placeholder="e.g. Fries 200°C">
+            </label>
+            <div class="field-row">
+              <label class="field">
+                <span class="field-label" data-i18n="tmMinLabel">Minutes</span>
+                <input type="number" id="tm-min" inputmode="numeric" min="0" max="600" step="1" value="15">
+              </label>
+              <label class="field">
+                <span class="field-label" data-i18n="tmSecLabel">Seconds</span>
+                <input type="number" id="tm-sec" inputmode="numeric" min="0" max="59" step="1" value="0">
+              </label>
+            </div>
+            <div class="quick-row" id="tm-quick">
+              <button class="quick-chip" type="button" data-tm-quick="5">5 min</button>
+              <button class="quick-chip" type="button" data-tm-quick="10">10 min</button>
+              <button class="quick-chip" type="button" data-tm-quick="15">15 min</button>
+              <button class="quick-chip" type="button" data-tm-quick="20">20 min</button>
+            </div>
+            <label class="check-row" style="margin-top:12px">
+              <input type="checkbox" id="tm-shake" checked>
+              <span data-i18n="tmShakeLabel">Remind me halfway to shake / flip</span>
+            </label>
+            <button class="btn btn-primary btn-block" type="button" id="tm-add">＋ <span data-i18n="tmAddBtn">Add timer</span></button>
+            <p class="timer-note" data-i18n="tmNote">Timers run in this browser tab only — keep the tab open (the tab title shows the countdown). Beeps use the Web Audio API and need the phone/computer volume on; the on-screen banner shows even when muted.</p>
+          </div>
+          <div>
+            <p class="timer-capacity" id="tm-capacity">0 / 3</p>
+            <div class="timer-grid" id="tm-list"></div>
+            <div class="timer-empty" id="tm-empty" data-i18n="tmEmpty">No timers yet. Add one on the left, or tap “Send to Timer” on the oven ↔ air fryer converter or the cheat sheet.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-no" data-i18n="faqNo">FAQ</p>
+          <h2 class="section-title" data-i18n="faqTitle">Questions about the conversions</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary data-i18n="faq1Q">How does the oven → air fryer conversion work?</summary>
+            <p data-i18n="faq1A">A standard oven is converted to an air fryer by lowering the temperature 15°C (range 20 to 15°C lower; about 25°F, which is why US charts say “−25°F”) and cutting the time by 20% (× 0.80, range × 0.75–0.85). A convection (fan) oven is already moving air, so the step is smaller: 10°C lower (range 15 to 10°C) and 15% shorter (× 0.85, range × 0.80–0.90). Going the other way (air fryer → oven) adds the temperature back and lengthens the time by the inverse (× 1.25 from an air fryer to a standard oven, × 1.176 to a convection oven). These are widely used starting points, not an official standard — air fryer models differ a lot.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq2Q">What do the food-type and basket adjustments change?</summary>
+            <p data-i18n="faq2A">When you convert to an air fryer: frozen convenience food gets 10% more time; vegetables get 10% less; baking gets an extra 10°C lower and 10% more time so the inside cooks through before the outside browns; meat and poultry are unchanged. Basket size and overlap: a single layer with no overlap × 1.00, half full or some overlap +10%, full or piled up +25% — but if the food is stacked above the rim, cook in batches instead of adding time. The adjustments are shown as separate lines so you can see the base conversion and the final setting.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq3Q">How is the microwave watt correction calculated?</summary>
+            <p data-i18n="faq3A">The time is scaled by equal energy: t₂ = t₁ × W₁ ÷ W₂, where W₁ is the wattage the recipe was written for and W₂ is your microwave's wattage. Example: a 700 W recipe for 3:00 becomes 180 s × 700 ÷ 1000 = 126 s = 2:06 in a 1000 W microwave. Because microwaves differ in efficiency, stir and test at 90% of the calculated time (1:53 here), then add the last 10% in 10–15 second steps if needed.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq4Q">Are the safe internal temperatures official?</summary>
+            <p data-i18n="faq4A">The safe minimums follow USDA FSIS guidance: poultry 74°C / 165°F; fresh pork, fish and beef steak 63°C / 145°F with a 3-minute rest; ground meat 71°C / 160°F; egg dishes 71°C / 160°F; reheated leftovers and frozen stuffed or breaded poultry items 74°C / 165°F. Items marked “—” (such as fries and vegetables) have no USDA minimum — cook until hot and crisp. Use a food thermometer in the thickest part, and note that rare or medium-rare steak is a personal preference below the USDA minimum (medium-rare is about 54–57°C / 130–135°F).</p>
+          </details>
+          <details>
+            <summary data-i18n="faq5Q">Do the timers keep running if I close the tab?</summary>
+            <p data-i18n="faq5A">No. The timers run inside this browser tab while it is open; the browser tab title shows the nearest countdown so you can see it in the tab bar. Closing or reloading the page clears the timers. Turn the volume up to hear the beep, and keep the screen on if you rely on the banner.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq6Q">Is my data saved anywhere?</summary>
+            <p data-i18n="faq6A">All calculations run inside your browser. Your converter and microwave inputs, temperature unit, language and theme are kept only in this device's localStorage so the page remembers them — you can clear them by clearing site data. Only anonymous page views and button-click statistics are collected by Google Analytics (G-DNGVSZ3SN9); the temperatures, times and labels you enter are never sent.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Affiliate gear -->
+    <section class="gear-section" id="gear">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-no" data-i18n="gearNo">GEAR</p>
+          <h2 class="section-title" data-i18n="gearTitle">Kitchen picks for air fryer &amp; oven cooking</h2>
+          <p class="section-sub" data-i18n="gearSub">Optional picks from AliExpress that pair with this calculator — a digital probe thermometer for checking safe internal temperatures, reusable air fryer silicone liners, a stand-up oven thermometer, a digital kitchen timer and an oil spray bottle.</p>
+        </div>
+        <div class="gear-grid">
+          <a class="gear-card" id="gear-1" data-affiliate="probe-thermometer" href="https://www.aliexpress.com/" target="_blank" rel="sponsored nofollow noopener">
+            <p class="gear-cat" data-i18n="gear1Cat">Probe thermometer</p>
+            <p class="gear-name" data-i18n="gear1Name">Digital Instant-Read Probe Thermometer</p>
+            <p class="gear-desc" data-i18n="gear1Desc">Check chicken, pork and steak reach the safe internal temperature in the cheat sheet — in seconds.</p>
+            <p class="gear-cta" data-i18n="gearCta">View on AliExpress ↗</p>
+          </a>
+          <a class="gear-card" id="gear-2" data-affiliate="air-fryer-liners" href="https://www.aliexpress.com/" target="_blank" rel="sponsored nofollow noopener">
+            <p class="gear-cat" data-i18n="gear2Cat">Air fryer liners</p>
+            <p class="gear-name" data-i18n="gear2Name">Reusable Air Fryer Silicone Liners (Round / Square)</p>
+            <p class="gear-desc" data-i18n="gear2Desc">Keep the basket clean and lift food out in one piece; choose the size that fits your basket.</p>
+            <p class="gear-cta" data-i18n="gearCta">View on AliExpress ↗</p>
+          </a>
+          <a class="gear-card" id="gear-3" data-affiliate="oven-thermometer" href="https://www.aliexpress.com/" target="_blank" rel="sponsored nofollow noopener">
+            <p class="gear-cat" data-i18n="gear3Cat">Oven thermometer</p>
+            <p class="gear-name" data-i18n="gear3Name">Stand-Up Stainless Steel Oven Thermometer</p>
+            <p class="gear-desc" data-i18n="gear3Desc">Many ovens run 10–20°C off the dial — check the real temperature before trusting a converted setting.</p>
+            <p class="gear-cta" data-i18n="gearCta">View on AliExpress ↗</p>
+          </a>
+          <a class="gear-card" id="gear-4" data-affiliate="kitchen-timer" href="https://www.aliexpress.com/" target="_blank" rel="sponsored nofollow noopener">
+            <p class="gear-cat" data-i18n="gear4Cat">Kitchen timer</p>
+            <p class="gear-name" data-i18n="gear4Name">Digital Magnetic Kitchen Timer with Loud Alarm</p>
+            <p class="gear-desc" data-i18n="gear4Desc">A stand-alone backup timer for the oven or air fryer when your phone is busy or on silent.</p>
+            <p class="gear-cta" data-i18n="gearCta">View on AliExpress ↗</p>
+          </a>
+          <a class="gear-card" id="gear-5" data-affiliate="oil-sprayer" href="https://www.aliexpress.com/" target="_blank" rel="sponsored nofollow noopener">
+            <p class="gear-cat" data-i18n="gear5Cat">Oil sprayer</p>
+            <p class="gear-name" data-i18n="gear5Name">Glass Oil Spray Bottle for Air Fryer &amp; Grilling</p>
+            <p class="gear-desc" data-i18n="gear5Desc">A light, even coat of oil helps frozen foods and vegetables crisp without drenching them.</p>
+            <p class="gear-cta" data-i18n="gearCta">View on AliExpress ↗</p>
+          </a>
+        </div>
+        <p class="disclosure" data-i18n="disclosure">Disclosure: As an AliExpress Affiliate, we earn from qualifying purchases at no extra cost to you. 고지: 이 사이트는 알리익스프레스 제휴 프로그램에 참여하고 있으며, 자격 있는 구매가 발생하면 추가 비용 없이 수수료를 받습니다.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-col">
+        <p class="footer-brand" data-i18n="brand">Air Fryer, Oven &amp; Microwave Lab</p>
+        <p class="footer-text"><span data-i18n="footerText1">Air Fryer, Oven &amp; Microwave Converter Lab — a free kitchen calculator by Everyday Smart Living</span></p>
+        <p class="footer-text footer-text-blog">
+          <a href="https://blog.naver.com/come0100" target="_blank" rel="noopener">네이버 블로그</a> ·
+          <a href="https://everydaysmartliving-tips.blogspot.com" target="_blank" rel="noopener">Everyday Smart Living Blog</a> ·
+          <a href="https://www.youtube.com/@EverydaySmartLivingKorea" target="_blank" rel="noopener">YouTube · Everyday Smart Living</a>
+        </p>
+        <p class="footer-text">
+          <a href="./privacy.html" data-i18n="legalPrivacy">Privacy Policy</a> ·
+          <a href="./terms.html" data-i18n="legalTerms">Terms of Use</a> ·
+          <a href="./contact.html" data-i18n="legalContact">Contact</a>
+        </p>
+      </div>
+      <div class="footer-links footer-downloads">
+        <p class="footer-links-title" data-i18n="footerShop">Digital downloads &amp; templates</p>
+        <p class="footer-note-inline" data-i18n="footerShopNote">Printable planners, budget trackers, 4K wallpapers and video loops made by the same studio.</p>
+        <ul>
+          <li><a href="https://comealive8.gumroad.com/l/2027-minimalist-planner" target="_blank" rel="noopener" data-gumroad="2027-minimalist-planner">2027 Minimalist Planner &amp; Calendar</a> <span class="price-tag">$5.99</span></li>
+          <li><a href="https://comealive8.gumroad.com/l/2027-budget-expense-tracker-kit" target="_blank" rel="noopener" data-gumroad="2027-budget-expense-tracker-kit">2027 Minimalist Budget &amp; Expense Tracker Kit</a> <span class="price-tag">$5.99</span></li>
+          <li><a href="https://comealive8.gumroad.com/l/4k-aesthetic-wallpaper-pack" target="_blank" rel="noopener" data-gumroad="4k-aesthetic-wallpaper-pack">4K Aesthetic Wallpaper Pack (10)</a> <span class="price-tag">$4.99</span></li>
+          <li><a href="https://comealive8.gumroad.com/l/aesthetic-video-loops-pack" target="_blank" rel="noopener" data-gumroad="aesthetic-vertical-video-loops-pack">Vertical Video Loops Pack (9:16)</a> <span class="price-tag">$5.99</span></li>
+          <li><a href="https://comealive8.gumroad.com/l/race-pace-band-training-log" target="_blank" rel="noopener" data-gumroad="race-pace-band-training-log">Race Pace Band &amp; Training Log (PDF)</a> <span class="price-tag">$5.99</span></li>
+          <li><a class="store-link" href="https://comealive8.gumroad.com" target="_blank" rel="noopener" data-gumroad="store"><span data-i18n="browseStore">Browse the whole store</span> <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <p class="footer-links-title" data-i18n="footerAlso">Also from Everyday Smart Living</p>
+        <ul>
+          <li><a href="https://www.youtube.com/@EverydaySmartLivingKorea" target="_blank" rel="noopener">YouTube — Everyday Smart Living</a></li>
+          <li><a href="https://come0100-jpg.github.io/everyday-smart-tools/" target="_blank" rel="noopener">Everyday Smart Tools</a></li>
+          <li><a href="https://come0100-jpg.github.io/creator-text-tools/" target="_blank" rel="noopener">Creator Text Tools</a></li>
+          <li><a href="https://come0100-jpg.github.io/quick-file-converter/" target="_blank" rel="noopener">Quick File Converter</a></li>
+          <li><a href="https://come0100-jpg.github.io/marathon-pace-lab/" target="_blank" rel="noopener">Marathon Pace &amp; Ability Lab</a></li>
+          <li><a href="https://come0100-jpg.github.io/qr-share-kit/" target="_blank" rel="noopener">QR &amp; Share Kit</a></li>
+          <li><a href="https://come0100-jpg.github.io/global-size-unit-converter/" target="_blank" rel="noopener">Global Size &amp; Unit Converter</a></li>
+          <li><a href="https://come0100-jpg.github.io/runlog-shoe-mileage/" target="_blank" rel="noopener">RunLog: Shoe Mileage Tracker</a></li>
+          <li><a href="https://come0100-jpg.github.io/global-trip-cost-planner/" target="_blank" rel="noopener">Global Trip Cost &amp; Spot Planner</a></li>
+          <li><a href="https://come0100-jpg.github.io/kr-benefit-calculator/" target="_blank" rel="noopener">KR Benefit &amp; Allowance Lab</a></li>
+          <li><a href="https://come0100-jpg.github.io/pay-loan-lab/" target="_blank" rel="noopener">Pay &amp; Loan Lab</a></li>
+          <li><a href="https://come0100-jpg.github.io/calorie-fasting-lab/" target="_blank" rel="noopener">Daily Calorie, Fasting &amp; Hydration Lab</a></li>
+          <li><a href="https://come0100-jpg.github.io/subscription-audit-lab/" target="_blank" rel="noopener">Subscription &amp; Recurring Cost Audit Lab</a></li>
+          <li><a href="https://come0100-jpg.github.io/timezone-business-day-lab/" target="_blank" rel="noopener">Global Timezone &amp; Business Day Lab</a></li>
+          <li><a href="https://come0100-jpg.github.io/fuel-ev-commute-lab/" target="_blank" rel="noopener">Fuel, EV &amp; Commute Cost Lab</a></li>
+          <li><a href="https://come0100-jpg.github.io/rent-vs-buy-lab/" target="_blank" rel="noopener">Rent vs. Buy &amp; Housing Cost Lab</a></li>
+        </ul>
+      </div>
+      <p class="footer-note" data-i18n="footerNote">All calculations run inside your browser and the values you enter are never sent anywhere. Store links go to Gumroad and product links may be AliExpress affiliate links; your inputs are not shared with them. Only anonymous page-view and interaction statistics are collected by Google Analytics (G-DNGVSZ3SN9). Cooking times and temperatures are general starting points, not food-safety or appliance advice — always check food is cooked through and consult your appliance manual.</p>
+    </div>
+    <div class="container footer-bottom">
+      <p class="footer-copy">© <span id="year">2026</span> Everyday Smart Living</p>
+      <p class="footer-copy" data-i18n="footerTagline">Convert it, time it, and check the temperature.</p>
+    </div>
+  </footer>
+
+  <div class="timer-alert" id="timer-alert" role="alert" aria-live="assertive">
+    <span class="timer-alert-text" id="timer-alert-text"></span>
+    <button class="timer-alert-close" id="timer-alert-close" type="button" aria-label="Dismiss">×</button>
+  </div>
+
+  <noscript>
+    <p style="text-align:center;padding:1rem;">Air Fryer, Oven &amp; Microwave Converter Lab needs JavaScript to calculate. Nothing you enter is sent anywhere.</p>
+  </noscript>
+
+  <script src="app.js?v=20261229a"></script>
+</body>
+</html>
